@@ -43,23 +43,26 @@ Examples:
 
 # Remote Admin GUI
 
-A Remote Admin Option has been added to track previously jailed players,
-in case the jailed player leaves and the staff forgets who they were.
-
-If you wish to hide this option in your RA, type `raOpt hide $jailed` in the Text-Based Remote Admin.
-
 > [!NOTE]
 > Remote Admin Options are not currently compatible with [CedMod](https://github.com/CedModV2/CedMod)
 
-Click the `REQUEST` button to view the previous player.
+> [!NOTE]
+> Previously jailed entries do not persist across full server restarts.
 
-Click the `REQUEST IP` button to view the next player.
+A Remote Admin Option has been added to track previously jailed players,
+in case the jailed player leaves and the staff forgets who they were.
 
-Click the `REQUEST AUTH` button to reveal the current entry's Steam ID and IP.
-IP access may be further configured in the [[config | Config#jail-history-ips]]
+The option is hidden if you haven't jailed anyone or if you've cleared the list.
+If you wish to hide this option in your RA completely, type `raOpt hide $jailed` in the Text-Based Remote Admin.
 
-Click the `EXTERNAL LOOKUP` button to clear the list.
-If the button is disabled, configure the server as shown [here](https://github.com/Axwabo/CommandSystem/wiki/Options)
+Select the `Previously Jailed` option in the RA, then click:
+
+- `REQUEST` to view the previous player.
+- `REQUEST IP` to view the next player.
+- `REQUEST AUTH`  to reveal the current entry's Steam ID and IP.
+  IP access may be further configured in the [[config | Config#jail-history-ips]]
+- `EXTERNAL LOOKUP` to clear the list.
+  If the button is disabled, configure the server as shown [here](https://github.com/Axwabo/CommandSystem/wiki/Options)
 
 The green double-page icon can be clicked to copy the player's nickname, Steam ID or IP.
 
