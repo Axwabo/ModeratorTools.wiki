@@ -262,9 +262,6 @@ Usage: `roundLockForceStart [keepDecontamination]`
 
 These two commands have been merged into one. They change the size of the given player(s).
 
-> [!NOTE]
-> This command is currently disabled as the scaling results in unwanted side effects.
-
 Usages:
 
 - `scale <players> reset`
