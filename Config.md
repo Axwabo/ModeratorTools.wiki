@@ -25,6 +25,12 @@ Disabled by default.
 
 Set the property to `true` to allow SCP-173 to move while being looked at by tutorials.
 
+# Tutorials Immune To AFK Kick
+
+Disabled byb default.
+
+Set the property to `true` to prevent all tutorial roles from being kicked for AFK.
+
 # God Mode Tutorials
 
 > [!IMPORTANT]
